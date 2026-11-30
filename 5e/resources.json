@@ -1015,12 +1015,6 @@
       "updated_at": "2026-05-18T22:07:01.618684"
     },
     {
-      "id": "soul_weaver",
-      "name": "Soul Weaver",
-      "path": "resources/class_soul_weaver_homebrew.rpg",
-      "updated_at": "2026-10-17T13:05:00.000000"
-    },
-    {
       "id": "warlock",
       "name": "Warlock",
       "path": "resources/class_warlock_phb.rpg",
@@ -19972,7 +19966,7 @@
       "id": "5d81fa76-319d-4e20-8984-6d79cf450a94",
       "name": "Bomba fantasma",
       "path": "resources/spell_ghost_bomb.rpg",
-      "updated_at": "2026-11-30T14:00:00.000000"
+      "updated_at": "2026-11-30T16:00:00.000000"
     },
     {
       "id": "giant_insect",
@@ -21466,13 +21460,13 @@
       "id": "cdb90872-b16f-4814-a5af-8f0c5101643b",
       "name": "Esplosione spiritica",
       "path": "resources/spell_spirit_burst.rpg",
-      "updated_at": "2026-11-30T14:00:00.000000"
+      "updated_at": "2026-11-30T16:00:00.000000"
     },
     {
       "id": "72e4dbd6-8706-4afa-bfdd-630b6043e0fe",
       "name": "Lettura dello spirito",
       "path": "resources/spell_spirit_reading.rpg",
-      "updated_at": "2026-11-30T14:00:00.000000"
+      "updated_at": "2026-11-30T16:00:00.000000"
     },
     {
       "id": "spiritual_weapon",
@@ -22000,7 +21994,7 @@
       "id": "6779b9ff-464e-42da-8687-ae42be5d4982",
       "name": "Iride trasceso",
       "path": "resources/spell_transcendent_iris.rpg",
-      "updated_at": "2026-11-30T14:00:00.000000"
+      "updated_at": "2026-11-30T16:00:00.000000"
     },
     {
       "id": "transmute_rock",
