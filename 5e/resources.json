@@ -970,7 +970,7 @@
       "id": "martial_artist",
       "name": "Martial Artist",
       "path": "resources/class_martial_artist_homebrew.rpg",
-      "updated_at": "2026-10-17T13:05:00.000000"
+      "updated_at": "2026-11-30T12:00:00.000000"
     },
     {
       "id": "monk",
@@ -1030,7 +1030,7 @@
       "id": "wizard",
       "name": "Wizard",
       "path": "resources/class_wizard_phb.rpg",
-      "updated_at": "2026-05-18T22:07:01.618684"
+      "updated_at": "2026-11-30T12:00:00.000000"
     },
     {
       "id": "arctic",
@@ -2023,6 +2023,12 @@
       "updated_at": "2024-12-20T18:50:28.420315"
     },
     {
+      "id": "1526c6c9-d30d-4f1e-9252-30d673d03fda",
+      "name": "Golden Mane",
+      "path": "resources/feat_golden_mane.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
+    },
+    {
       "id": "gourmand",
       "name": "Gourmand",
       "path": "resources/feat_gourmand_ua.rpg",
@@ -2291,6 +2297,12 @@
       "name": "Outlands Envoy",
       "path": "resources/feat_outlands_envoy_sato.rpg",
       "updated_at": "2026-02-07T10:30:48.627534"
+    },
+    {
+      "id": "ddc08747-b377-46c5-a37f-94c0c1845a3c",
+      "name": "Paranormal Introspection",
+      "path": "resources/feat_paranormal_introspection.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
     },
     {
       "id": "perceptive",
@@ -18595,6 +18607,12 @@
       "updated_at": "2024-12-20T18:50:46.627288"
     },
     {
+      "id": "1b849d07-e3ca-41f9-b46a-ac63dd0fc790",
+      "name": "Animate Dead (Souls)",
+      "path": "resources/spell_animate_dead_souls.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
+    },
+    {
       "id": "animate_objects",
       "name": "Animate Objects",
       "path": "resources/spell_animate_objects_aag.rpg",
@@ -18725,6 +18743,12 @@
       "name": "Awaken",
       "path": "resources/spell_awaken_phb.rpg",
       "updated_at": "2024-12-20T18:50:46.646977"
+    },
+    {
+      "id": "3749d2e3-c0a6-449f-b6ea-7625d4b304ca",
+      "name": "Baleful Light",
+      "path": "resources/spell_baleful_light.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
     },
     {
       "id": "bane",
@@ -19303,6 +19327,12 @@
       "updated_at": "2024-12-20T18:50:46.631207"
     },
     {
+      "id": "e855aade-3058-436f-8da4-2ba64ebedf7a",
+      "name": "Death Knell",
+      "path": "resources/spell_death_knell.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
+    },
+    {
       "id": "death_ward",
       "name": "Death Ward",
       "path": "resources/spell_death_ward_phb.rpg",
@@ -19519,6 +19549,12 @@
       "updated_at": "2024-12-20T18:50:46.667081"
     },
     {
+      "id": "a5cdeef6-b778-42b0-99b6-edb328cb137c",
+      "name": "Ectoplasmic Weapon",
+      "path": "resources/spell_ectoplasmic_weapon.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
+    },
+    {
       "id": "eldritch_blast",
       "name": "Eldritch Blast",
       "path": "resources/spell_eldritch_blast_phb.rpg",
@@ -19613,6 +19649,12 @@
       "name": "Evard's Black Tentacles",
       "path": "resources/spell_evard_s_black_tentacles_phb.rpg",
       "updated_at": "2024-12-20T18:50:46.678016"
+    },
+    {
+      "id": "f28739d3-97cb-46a9-ba20-398beab165a2",
+      "name": "Exorcism",
+      "path": "resources/spell_exorcism.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
     },
     {
       "id": "expeditious_retreat",
@@ -19927,6 +19969,12 @@
       "updated_at": "2024-12-20T18:50:46.654399"
     },
     {
+      "id": "5d81fa76-319d-4e20-8984-6d79cf450a94",
+      "name": "Ghost Bomb",
+      "path": "resources/spell_ghost_bomb.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
+    },
+    {
       "id": "giant_insect",
       "name": "Giant Insect",
       "path": "resources/spell_giant_insect_phb.rpg",
@@ -20017,6 +20065,12 @@
       "updated_at": "2026-08-30T09:49:14.727105"
     },
     {
+      "id": "6471590e-202c-49be-a2e8-f6a6e240ade7",
+      "name": "Grim Recovery",
+      "path": "resources/spell_grim_recovery.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
+    },
+    {
       "id": "guardian_of_faith",
       "name": "Guardian of Faith",
       "path": "resources/spell_guardian_of_faith_phb.rpg",
@@ -20087,6 +20141,12 @@
       "name": "Haste",
       "path": "resources/spell_haste_phb.rpg",
       "updated_at": "2024-12-20T18:50:46.632677"
+    },
+    {
+      "id": "feaf0b56-e3de-4d6e-9fea-d0382717911c",
+      "name": "Haunted House",
+      "path": "resources/spell_haunted_house.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
     },
     {
       "id": "heal",
@@ -20309,6 +20369,12 @@
       "name": "Invisibility",
       "path": "resources/spell_invisibility_phb.rpg",
       "updated_at": "2024-12-20T18:50:46.646436"
+    },
+    {
+      "id": "eb983d5b-2bb2-4cd5-b292-5cceaf649367",
+      "name": "Invoke Poltergeist",
+      "path": "resources/spell_invoke_poltergeist.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
     },
     {
       "id": "c8e5acb6-6684-4b0f-8a54-acc7cd19988e",
@@ -21397,6 +21463,18 @@
       "updated_at": "2024-12-20T18:50:46.663720"
     },
     {
+      "id": "cdb90872-b16f-4814-a5af-8f0c5101643b",
+      "name": "Spirit Burst",
+      "path": "resources/spell_spirit_burst.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
+    },
+    {
+      "id": "72e4dbd6-8706-4afa-bfdd-630b6043e0fe",
+      "name": "Spirit Reading",
+      "path": "resources/spell_spirit_reading.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
+    },
+    {
       "id": "spiritual_weapon",
       "name": "Spiritual Weapon",
       "path": "resources/spell_spiritual_weapon_phb.rpg",
@@ -21617,6 +21695,12 @@
       "name": "Summon Fiend",
       "path": "resources/spell_summon_fiend_phb.rpg",
       "updated_at": "2024-12-20T18:50:46.697660"
+    },
+    {
+      "id": "69edc12e-9498-46f9-aeda-c09c332cad3f",
+      "name": "Summon Ghost",
+      "path": "resources/spell_summon_ghost.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
     },
     {
       "id": "summon_greater_demon",
@@ -21911,6 +21995,12 @@
       "name": "Totentanz",
       "path": "resources/spell_totentanz_homebrew.rpg",
       "updated_at": "2026-09-17T11:41:24.987735"
+    },
+    {
+      "id": "6779b9ff-464e-42da-8687-ae42be5d4982",
+      "name": "Transcendent Iris",
+      "path": "resources/spell_transcendent_iris.rpg",
+      "updated_at": "2026-11-30T12:00:00.000000"
     },
     {
       "id": "transmute_rock",
