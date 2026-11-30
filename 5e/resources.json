@@ -970,7 +970,7 @@
       "id": "martial_artist",
       "name": "Martial Artist",
       "path": "resources/class_martial_artist_homebrew.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "monk",
@@ -1030,7 +1030,7 @@
       "id": "wizard",
       "name": "Wizard",
       "path": "resources/class_wizard_phb.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "arctic",
@@ -2024,9 +2024,9 @@
     },
     {
       "id": "1526c6c9-d30d-4f1e-9252-30d673d03fda",
-      "name": "Golden Mane",
+      "name": "Chioma aurea",
       "path": "resources/feat_golden_mane.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "gourmand",
@@ -2300,9 +2300,9 @@
     },
     {
       "id": "ddc08747-b377-46c5-a37f-94c0c1845a3c",
-      "name": "Paranormal Introspection",
+      "name": "Introspezione paranormale",
       "path": "resources/feat_paranormal_introspection.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "perceptive",
@@ -18608,9 +18608,9 @@
     },
     {
       "id": "1b849d07-e3ca-41f9-b46a-ac63dd0fc790",
-      "name": "Animate Dead (Souls)",
+      "name": "Animare i morti",
       "path": "resources/spell_animate_dead_souls.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "animate_objects",
@@ -18746,9 +18746,9 @@
     },
     {
       "id": "3749d2e3-c0a6-449f-b6ea-7625d4b304ca",
-      "name": "Baleful Light",
+      "name": "Luce nefasta",
       "path": "resources/spell_baleful_light.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "bane",
@@ -19328,9 +19328,9 @@
     },
     {
       "id": "e855aade-3058-436f-8da4-2ba64ebedf7a",
-      "name": "Death Knell",
+      "name": "Rintocco dei morti",
       "path": "resources/spell_death_knell.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "death_ward",
@@ -19550,9 +19550,9 @@
     },
     {
       "id": "a5cdeef6-b778-42b0-99b6-edb328cb137c",
-      "name": "Ectoplasmic Weapon",
+      "name": "Arma ectoplasmica",
       "path": "resources/spell_ectoplasmic_weapon.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "eldritch_blast",
@@ -19652,9 +19652,9 @@
     },
     {
       "id": "f28739d3-97cb-46a9-ba20-398beab165a2",
-      "name": "Exorcism",
+      "name": "Esorcismo",
       "path": "resources/spell_exorcism.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "expeditious_retreat",
@@ -19970,9 +19970,9 @@
     },
     {
       "id": "5d81fa76-319d-4e20-8984-6d79cf450a94",
-      "name": "Ghost Bomb",
+      "name": "Bomba fantasma",
       "path": "resources/spell_ghost_bomb.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "giant_insect",
@@ -20066,9 +20066,9 @@
     },
     {
       "id": "6471590e-202c-49be-a2e8-f6a6e240ade7",
-      "name": "Grim Recovery",
+      "name": "Ripresa funesta",
       "path": "resources/spell_grim_recovery.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "guardian_of_faith",
@@ -20144,9 +20144,9 @@
     },
     {
       "id": "feaf0b56-e3de-4d6e-9fea-d0382717911c",
-      "name": "Haunted House",
+      "name": "Casa infestata",
       "path": "resources/spell_haunted_house.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "heal",
@@ -20372,9 +20372,9 @@
     },
     {
       "id": "eb983d5b-2bb2-4cd5-b292-5cceaf649367",
-      "name": "Invoke Poltergeist",
+      "name": "Invoca Poltergeist",
       "path": "resources/spell_invoke_poltergeist.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "c8e5acb6-6684-4b0f-8a54-acc7cd19988e",
@@ -21464,15 +21464,15 @@
     },
     {
       "id": "cdb90872-b16f-4814-a5af-8f0c5101643b",
-      "name": "Spirit Burst",
+      "name": "Esplosione spiritica",
       "path": "resources/spell_spirit_burst.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "72e4dbd6-8706-4afa-bfdd-630b6043e0fe",
-      "name": "Spirit Reading",
+      "name": "Lettura dello spirito",
       "path": "resources/spell_spirit_reading.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "spiritual_weapon",
@@ -21698,9 +21698,9 @@
     },
     {
       "id": "69edc12e-9498-46f9-aeda-c09c332cad3f",
-      "name": "Summon Ghost",
+      "name": "Evoca fantasma",
       "path": "resources/spell_summon_ghost.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "summon_greater_demon",
@@ -21998,9 +21998,9 @@
     },
     {
       "id": "6779b9ff-464e-42da-8687-ae42be5d4982",
-      "name": "Transcendent Iris",
+      "name": "Iride trasceso",
       "path": "resources/spell_transcendent_iris.rpg",
-      "updated_at": "2026-11-30T12:00:00.000000"
+      "updated_at": "2026-11-30T14:00:00.000000"
     },
     {
       "id": "transmute_rock",
