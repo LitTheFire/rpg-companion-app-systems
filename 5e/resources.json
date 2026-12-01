@@ -17983,6 +17983,12 @@
       "updated_at": "2024-12-20T18:50:53.877165"
     },
     {
+      "id": "uomo_cactus",
+      "name": "Uomo Cactus",
+      "path": "resources/race_uomo_cactus.rpg",
+      "updated_at": "2026-12-01T12:00:00.000000"
+    },
+    {
       "id": "vampire",
       "name": "Vampire",
       "path": "resources/race_vampire_psix.rpg",
